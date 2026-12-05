@@ -38,6 +38,8 @@ Technical articles on [Medium](https://medium.com/@bichengwang17):
 | 2026-09 | [When Your Best Features Don't Exist: Graph Learning for Cross-Entity Sparsity in Marketplace Decisions](https://medium.com/@bichengwang17/when-your-best-features-dont-exist-graph-learning-for-cross-entity-sparsity-in-marketplace-09077c364fbc) |
 | 2025-02 | [Large-Scale AI System: How Dynamic Recommendations and Pricing Real-time Optimization](https://medium.com/@bichengwang17/2023-how-does-large-scale-pricing-ml-eco-system-work-ccb2235e2aff) |
 
+[Publisher](https://github.com/BichengWang/publisher) is the private publishing workspace. GitHub access is required.
+
 ## Open Source
 
 | Project | What it does |
