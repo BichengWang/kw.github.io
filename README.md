@@ -1,4 +1,4 @@
-# Kenneth (Bicheng) Wang
+# Bicheng (Kenneth) Wang
 
 **Principal-level Machine Learning Engineer**: AI agents, agent memory and reasoning, and large-scale pricing & marketplace ML systems. Based in the Bay Area; building [Altair AI](https://altairworld.com); industry experience at Salesforce, xAI, and Uber.
 
